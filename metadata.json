@@ -1,0 +1,6 @@
+{
+  "name": "Redwood IMG",
+  "description": "Extractor automático de boot.img, vendor_boot.img y dtbo.img desde custom ROMs (.zip / payload.bin) para Poco X5 Pro 5G (redwood) — Comunidad Poco X5 Pro 5G Latam.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

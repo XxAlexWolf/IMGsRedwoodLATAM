@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <files-path name="extracted_files" path="extracted/" />
+    <external-files-path name="external_extracted" path="extracted/" />
+    <cache-path name="shared_packs" path="packs/" />
+</paths>

@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Redwood IMG</string>
+    <string name="app_subtitle">Poco X5 Pro 5G Latam • redwood</string>
+    <string name="tab_extractor">Extractor</string>
+    <string name="tab_files">Extraídos</string>
+    <string name="tab_fastboot">Guías</string>
+
+    <string name="hero_badge">POCO X5 PRO 5G LATAM • REDWOOD</string>
+    <string name="hero_title">Extractor de los 3 IMGs</string>
+    <string name="hero_description">Saca boot.img, vendor_boot.img y dtbo.img directamente desde el .zip de tu custom ROM o payload.bin sin necesidad de PC.</string>
+
+    <string name="pick_rom_title">Seleccionar Custom ROM (.zip o payload.bin)</string>
+    <string name="pick_rom_subtitle">Compatible con Evolution X, LineageOS, crDroid, PixelOS y más</string>
+    <string name="pick_rom_button">Elegir archivo ROM</string>
+    <string name="change_rom_button">Cambiar ROM</string>
+
+    <string name="inspecting_rom">Analizando estructura de la ROM…</string>
+    <string name="extract_action">Extraer %1$d IMGs</string>
+    <string name="extract_cancel">Cancelar extracción</string>
+    <string name="extract_done_title">Extracción completada</string>
+    <string name="export_downloads">Guardar en Descargas (PC / USB)</string>
+    <string name="share_imgs">Compartir IMGs</string>
+    <string name="share_zip_pack">Compartir Pack .ZIP</string>
+    <string name="copy_telegram_post">Copiar plantilla Telegram</string>
+
+    <string name="empty_files_title">Aún no hay IMGs extraídos</string>
+    <string name="empty_files_subtitle">Selecciona una custom ROM en la pestaña Extractor para obtener boot.img, vendor_boot.img y dtbo.img listos para pasar a tu PC.</string>
+
+    <string name="fastboot_guide_title">Guías y Ajustes • redwood</string>
+    <string name="fastboot_guide_subtitle">Poco X5 Pro 5G (A/B) • Comunidad Latam</string>
+    <string name="community_title">Comunidad Poco X5 Pro 5G Latam</string>
+    <string name="community_subtitle">Configura los enlaces de tu grupo y canal de Telegram para compartir los 3 IMGs rápidamente.</string>
+</resources>
